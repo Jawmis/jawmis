@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jamis Bade 👋</h1>
+<h1 align="center">Hi, I'm Jamis Bade </h1>
 <h3 align="center">Software Engineer · Backend & Distributed Systems · CS @ CCNY</h3>
 
 <p align="center">
