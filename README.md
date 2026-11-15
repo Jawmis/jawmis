@@ -11,7 +11,7 @@
 
 ### About Me
 
-I'm a Computer Science student at **The City College of New York** (Class of 2027), focused on backend engineering, distributed systems, and scalable cloud infrastructure. I build full-stack applications with a particular interest in **trading systems, workflow automation, and developer tooling**. Currently a Data Science Track cohort member at **CUNY Tech Prep**.
+I'm a Computer Science student at **The City College of New York** (Class of 2028), focused on backend engineering, distributed systems, and scalable cloud infrastructure. I build full-stack applications with a particular interest in **trading systems, workflow automation, and developer tooling**. Currently a Data Science Track cohort member at **CUNY Tech Prep**.
 
 ---
 
