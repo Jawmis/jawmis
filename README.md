@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jamis Bade</h1>
+<h1 align="center">Jamis Bade</h1>
 <h3 align="center">Software Engineer · Backend, Distributed Systems, DevOps &amp; Cloud Infrastructure · CS @ CCNY</h3>
 
 <p align="center">
@@ -40,7 +40,6 @@ Computer Science student at **The City College of New York** (Class of 2028) and
 
 - **Backend & Distributed Systems:** APIs, low-latency services, state consistency, and workflow orchestration
 - **DevOps & Cloud Infrastructure:** Containerization, CI/CD automation, and cloud deployments on Docker, Kubernetes, and AWS
-- **Trading & Tooling:** Automated trading pipelines, real-time systems, and developer tools
 
 ---
 
